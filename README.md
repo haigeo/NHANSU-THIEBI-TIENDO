@@ -1,2 +1,2 @@
-# NH-N-S---THI-T-B---TI-N-
+# NHANSU-THIETBI-TIENDO
  LẬP NHÂN SỰ - THIẾT BỊ - TIẾN ĐỘ
